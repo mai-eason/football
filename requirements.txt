@@ -1,0 +1,9 @@
+# Python 3.10+
+#
+# Core runtime is intentionally standard-library only so the prediction Skill can
+# run in constrained agent environments without dependency installation.
+#
+# Suggested next-layer dependencies when adding API/dashboard services:
+# fastapi>=0.115
+# uvicorn[standard]>=0.30
+# pandas>=2.2
